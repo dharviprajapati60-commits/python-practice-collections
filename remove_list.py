@@ -1,0 +1,6 @@
+numbers=input("Enter numbers sepereted by space=")
+num_list=list(map(int,numbers.split()))
+unique_list=set(num_list)
+unique_list=list(unique_list)
+print("Original list:",num_list)
+print("without duplicates:",unique_list)

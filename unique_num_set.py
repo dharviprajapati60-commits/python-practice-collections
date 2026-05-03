@@ -1,0 +1,5 @@
+numbers=input("Enter numbers sepreted by space=")
+num_list=list(map(int,numbers.split()))
+unique_numbers=set(num_list)
+print("unique numbers are=")
+print(unique_numbers)
